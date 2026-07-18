@@ -1,0 +1,525 @@
+{
+  "name": "Gran Turismo (Europe) (EnFrDeEsItNlPtRu) (v2.00)",
+  "system": "psp",
+  "file": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip",
+  "size": 1076847099,
+  "md5": "e852778f45384bfe4aca8501b80e4bee",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part000",
+      "size": 10485760,
+      "md5": "477868e0a73013e58f95fe71c23ecf11"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part001",
+      "size": 10485760,
+      "md5": "3ef4119979c0af83d0aa2814815919f2"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part002",
+      "size": 10485760,
+      "md5": "1d89bdc2cdc77455d305b6b15124706a"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part003",
+      "size": 10485760,
+      "md5": "a8b75a40f5f74c20d7197de391a960a9"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part004",
+      "size": 10485760,
+      "md5": "0e69eaed43c6603fcfce99a3cf854136"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part005",
+      "size": 10485760,
+      "md5": "1552749caa7fcf8d830bc94e1211211f"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part006",
+      "size": 10485760,
+      "md5": "a7dde8b7843b6878eeb019f36392e198"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part007",
+      "size": 10485760,
+      "md5": "3ec2e2ec044239cfe375f9c751b293b8"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part008",
+      "size": 10485760,
+      "md5": "815f23b51d1dddc2eb287f10ec6b9ba6"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part009",
+      "size": 10485760,
+      "md5": "afeee7cae464c6f5c8868ce8e1c9d387"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part010",
+      "size": 10485760,
+      "md5": "01e27383a6597cb692e0cda3f306bb26"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part011",
+      "size": 10485760,
+      "md5": "369441877c18d21157da9f164a24d906"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part012",
+      "size": 10485760,
+      "md5": "aedc66f74b38057c9c284a65845c6703"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part013",
+      "size": 10485760,
+      "md5": "2be19dabfd169e127c525514cccfc4b8"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part014",
+      "size": 10485760,
+      "md5": "9ca08856545b8250f458509ee207851d"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part015",
+      "size": 10485760,
+      "md5": "cef587f0b962717fd1067a37164ec98c"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part016",
+      "size": 10485760,
+      "md5": "e4ec9ab1604255f7a4fcec8f73005d4e"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part017",
+      "size": 10485760,
+      "md5": "e90a5cdf1f7886dab410cd67e29d3ba9"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part018",
+      "size": 10485760,
+      "md5": "2ffeba55b68968f48c9ce59c37f10de6"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part019",
+      "size": 10485760,
+      "md5": "cd87c3a0d00810aa4c1597205d972ecb"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part020",
+      "size": 10485760,
+      "md5": "a950b98d7b12a3ff927871fc9ddd4a55"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part021",
+      "size": 10485760,
+      "md5": "06195a5c19524411d4e22298788cc841"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part022",
+      "size": 10485760,
+      "md5": "d1fbc63964ece9cf2925dc8cec03edb0"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part023",
+      "size": 10485760,
+      "md5": "f93aac84a0ec661d5b22cf000bc2bb3b"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part024",
+      "size": 10485760,
+      "md5": "e5b384bdbdd26caacfac67d01cf99cd3"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part025",
+      "size": 10485760,
+      "md5": "3e47f92c5da9006dcfefaf7fa8183d96"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part026",
+      "size": 10485760,
+      "md5": "c54766631c559a5de738831da116d79f"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part027",
+      "size": 10485760,
+      "md5": "d74ca3b5e33a6e412733864c4248baf3"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part028",
+      "size": 10485760,
+      "md5": "f309a27f7367e5659dda8370bddf6bd7"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part029",
+      "size": 10485760,
+      "md5": "695101aaa8354721d2d1a90d487b202f"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part030",
+      "size": 10485760,
+      "md5": "2e94d6ac087a7d2dd2a81250fffb05cd"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part031",
+      "size": 10485760,
+      "md5": "37f9242072a088e7baebbc638d971876"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part032",
+      "size": 10485760,
+      "md5": "8abd00ff06f5a6c27aa90f42a122a79b"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part033",
+      "size": 10485760,
+      "md5": "3b267a062fbd41901e48e50a56804124"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part034",
+      "size": 10485760,
+      "md5": "9e2efd98e30aa29dbc82b4d854b0fa91"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part035",
+      "size": 10485760,
+      "md5": "09bbfe63bf033d5fd1b26684dd4dbd0c"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part036",
+      "size": 10485760,
+      "md5": "f788defc9bf0c2843f84f0ccf283f55d"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part037",
+      "size": 10485760,
+      "md5": "fc918543227244ad73a16352e1ed9d54"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part038",
+      "size": 10485760,
+      "md5": "7acd84274063908517e2ea8ca1b67c06"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part039",
+      "size": 10485760,
+      "md5": "7dff286cb336ef746ce251589d0201f6"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part040",
+      "size": 10485760,
+      "md5": "14d50bc4862de93d80e6931770fef4b7"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part041",
+      "size": 10485760,
+      "md5": "c48a437e49364ffa5156bb53308cbe0f"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part042",
+      "size": 10485760,
+      "md5": "6260823f9bf0c6e80f629813d21d7348"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part043",
+      "size": 10485760,
+      "md5": "f053909d5ab431f0ee1a0a79616bd084"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part044",
+      "size": 10485760,
+      "md5": "0c18c923f4831141218a2ea1be28af4a"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part045",
+      "size": 10485760,
+      "md5": "1a039f53f420d5659d0453cb4b4ad46a"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part046",
+      "size": 10485760,
+      "md5": "db4583d479572a1f56cd744fa01e7c3e"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part047",
+      "size": 10485760,
+      "md5": "79a3633959b40d8d1e1a5b2d2fd1f75d"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part048",
+      "size": 10485760,
+      "md5": "4bfacf60be87fdf5b9486f9540e9e17e"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part049",
+      "size": 10485760,
+      "md5": "50be2a0efcea680b804f532493d9e338"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part050",
+      "size": 10485760,
+      "md5": "22b3606e3a3f622ba6eae98b772f0303"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part051",
+      "size": 10485760,
+      "md5": "f80445ceb56986487082f25372e51f99"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part052",
+      "size": 10485760,
+      "md5": "cc624a4450ecb6616eb99c53ac82737f"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part053",
+      "size": 10485760,
+      "md5": "bc3fd98b384d60eb81f83bd4ace9e617"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part054",
+      "size": 10485760,
+      "md5": "82218d08ed29c995ac9912106716ca3b"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part055",
+      "size": 10485760,
+      "md5": "ad1ec762d0aafe73464c0eeb9c74db0f"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part056",
+      "size": 10485760,
+      "md5": "d04d17952a1f9ebfa393266dc22bf939"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part057",
+      "size": 10485760,
+      "md5": "0282517e307da9a3e5a0a3b928b6e5bd"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part058",
+      "size": 10485760,
+      "md5": "f1907efd8e7e07a4610d4a1448ca1210"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part059",
+      "size": 10485760,
+      "md5": "1d5fd2cf12b1325e103d7acf6bc4f946"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part060",
+      "size": 10485760,
+      "md5": "8e0123d8ad1e3a717f253afa6cbb442d"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part061",
+      "size": 10485760,
+      "md5": "64a690d2826ef5c32bf7f207aa7bd77e"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part062",
+      "size": 10485760,
+      "md5": "31512e5843b73512ddf1e155b8828494"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part063",
+      "size": 10485760,
+      "md5": "d0e8770a94cc25238e0ef83e42be1ef3"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part064",
+      "size": 10485760,
+      "md5": "f900f277acb541ecaa1d617449b220dc"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part065",
+      "size": 10485760,
+      "md5": "cf1b4a3a3bbc5ae0b3f6535bd053723f"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part066",
+      "size": 10485760,
+      "md5": "74c4bf6436c5bcc1566329ef81f77ebe"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part067",
+      "size": 10485760,
+      "md5": "08e08dd7dd43a43fc044915f4e8f7320"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part068",
+      "size": 10485760,
+      "md5": "ef38255b9ab7ad8dcb64598ef26a8211"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part069",
+      "size": 10485760,
+      "md5": "ede1466bc4b7dce976f921ab579f99b0"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part070",
+      "size": 10485760,
+      "md5": "ea8474a2686b34d52e4b8e6bb0765120"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part071",
+      "size": 10485760,
+      "md5": "66165401cbc774dc8d61dd2f724cc63c"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part072",
+      "size": 10485760,
+      "md5": "6ec9eb069ee4f827da8f8658199e5306"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part073",
+      "size": 10485760,
+      "md5": "74783876011a38272f857d5bd8d552de"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part074",
+      "size": 10485760,
+      "md5": "4bfa8874fa618f49d30ac0659fffbccf"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part075",
+      "size": 10485760,
+      "md5": "b1862253d2f4aa3eef47844cb29639c7"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part076",
+      "size": 10485760,
+      "md5": "1c3fb5b9b04ccff2b15b998f34470989"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part077",
+      "size": 10485760,
+      "md5": "8b7fb14c38cfc714f78911330a792973"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part078",
+      "size": 10485760,
+      "md5": "fab45a635ad34a33a9a9557bdb37666a"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part079",
+      "size": 10485760,
+      "md5": "a853ae6daf7fb64e3f62c0687e05d2bd"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part080",
+      "size": 10485760,
+      "md5": "baf5bdfce2fdedc74493e81352ae9494"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part081",
+      "size": 10485760,
+      "md5": "33bd7a9ced004ec4f93b1156eff05422"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part082",
+      "size": 10485760,
+      "md5": "76ec6b569db9e069b470e340971bdae6"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part083",
+      "size": 10485760,
+      "md5": "8a2ee563740ae5774195450b79ca4280"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part084",
+      "size": 10485760,
+      "md5": "855fcfcef76e1257c735d8fe336538b7"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part085",
+      "size": 10485760,
+      "md5": "8766d593d4c99cb56a3e0eb8bfa325e9"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part086",
+      "size": 10485760,
+      "md5": "cba9c868aee2f13d54466546c543782f"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part087",
+      "size": 10485760,
+      "md5": "037f9f35943563248e2fcc806d95e0bc"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part088",
+      "size": 10485760,
+      "md5": "77c85cd1144913f5f0d486a233a8ba8b"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part089",
+      "size": 10485760,
+      "md5": "d5d429252e6a2857b7893b9bdacfd0fc"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part090",
+      "size": 10485760,
+      "md5": "dd75fa86878d12b3f6bc1dc029bb5594"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part091",
+      "size": 10485760,
+      "md5": "1a1649c05477228688fe57111601fe79"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part092",
+      "size": 10485760,
+      "md5": "1d1e68cd352e9dbde6d9e6a516c5347d"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part093",
+      "size": 10485760,
+      "md5": "5e27d32a8f3c7d8a0aa65be354ae6d34"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part094",
+      "size": 10485760,
+      "md5": "d340ad9cd39bd850d57fd55cb3dd6577"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part095",
+      "size": 10485760,
+      "md5": "75d1926f8656607699e8c4d4f3ce7804"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part096",
+      "size": 10485760,
+      "md5": "a9bed29c70aaa16fec0a7f3ce1be036c"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part097",
+      "size": 10485760,
+      "md5": "d791fd5b631670b597d810d741e899fb"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part098",
+      "size": 10485760,
+      "md5": "2b160061137a3b330ea3ca15a9f0438e"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part099",
+      "size": 10485760,
+      "md5": "1d295926227cb3b531eb99f29c97adde"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part100",
+      "size": 10485760,
+      "md5": "1cda8dd8646b8dbcb4671fe241c17fb5"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part101",
+      "size": 10485760,
+      "md5": "910f63857cc337bcac280405e8eed9c8"
+    },
+    {
+      "name": "gran-turismo-europe-enfrdeesitnlptru-v2-00.zip.part102",
+      "size": 7299579,
+      "md5": "0cca0af2693b5eba1bc02d9f928a48c8"
+    }
+  ]
+}
